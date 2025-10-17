@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiLab09", "MiLab09\MiLab09.csproj", "{49469274-1A82-4C23-A8AF-4B7421F60342}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49469274-1A82-4C23-A8AF-4B7421F60342}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49469274-1A82-4C23-A8AF-4B7421F60342}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49469274-1A82-4C23-A8AF-4B7421F60342}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49469274-1A82-4C23-A8AF-4B7421F60342}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D742C9E-7C05-4C56-8E81-F3642C7C97A5}
+	EndGlobalSection
+EndGlobal
